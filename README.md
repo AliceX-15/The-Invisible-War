@@ -49,7 +49,7 @@ L'interpretazione deve tenere conto della copertura variabile della raccolta, de
 ## Documentazione
 
 - [Presentazione PowerPoint](docs/The_Invisible_War.pptx)
-- [Discorso generale della presentazione](docs/discorso-generale-presentazione.pdf)
+- [Relazione tecnica del progetto](docs/relazione-tecnica-progetto.pdf)
 
 ## Dataset e fonti
 
