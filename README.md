@@ -55,6 +55,6 @@ L'interpretazione deve tenere conto della copertura variabile della raccolta, de
 
 - [EuRepoC – Global Dataset](https://eurepoc.eu/)
 - [EuRepoC – Methodology](https://eurepoc.eu/methodology/)
-- EuRepoC – Cyber Conflict Briefing 2023
-- Microsoft – Digital Defense Report 2024
-- ENISA – Sectorial Threat Landscape: Public Administration (novembre 2025)
+- [EuRepoC – Cyber Conflict Briefing 2023](https://eurepoc.eu/wp-content/uploads/2024/01/EuRepoC-Cyber-Conflict-Briefing-2023-Cyber-Activity-Balance.pdf)
+- [Microsoft – Digital Defense Report 2024](https://www.microsoft.com/en-us/security/security-insider/intelligence-reports/microsoft-digital-defense-report-2024)
+- [ENISA – Sectorial Threat Landscape: Public Administration](https://www.enisa.europa.eu/publications/enisa-sectorial-threat-landscape-public-administration)
