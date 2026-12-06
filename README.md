@@ -1,7 +1,6 @@
 # The Invisible War
 
 **Analisi esplorativa e clustering degli incidenti informatici globali**  
-Progetto universitario di Visualizzazione dei Dati.
 
 ## Panoramica
 
@@ -59,7 +58,3 @@ L'interpretazione deve tenere conto della copertura variabile della raccolta, de
 - EuRepoC – Cyber Conflict Briefing 2023
 - Microsoft – Digital Defense Report 2024
 - ENISA – Sectorial Threat Landscape: Public Administration (novembre 2025)
-
----
-
-*Progetto realizzato per il corso universitario di Visualizzazione dei Dati.*
