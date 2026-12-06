@@ -49,14 +49,8 @@ L'interpretazione deve tenere conto della copertura variabile della raccolta, de
 
 ## Documentazione
 
-- [Relazione descrittiva del progetto](docs/relazione-progetto.md)
+- [Presentazione](docs/presentazione.md)
 - [Sintesi del progetto](docs/project-overview.md)
-
-La presentazione PowerPoint aggiornata può essere aggiunta alla cartella `docs/` con il nome:
-
-`The_Invisible_War_colori_cluster.pptx`
-
-Le istruzioni per aggiungerla al repository sono disponibili in [docs/aggiungere-presentazione.md](docs/aggiungere-presentazione.md).
 
 ## Dataset e fonti
 
