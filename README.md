@@ -1,6 +1,6 @@
 # The Invisible War
 
-**Analisi esplorativa e clustering degli incidenti informatici globali**  
+**Analisi esplorativa e clustering degli incidenti informatici globali**
 
 ## Panoramica
 
@@ -48,8 +48,7 @@ L'interpretazione deve tenere conto della copertura variabile della raccolta, de
 
 ## Documentazione
 
-- [Presentazione](docs/presentazione.md)
-- [Sintesi del progetto](docs/project-overview.md)
+- [Discorso generale della presentazione](docs/discorso-generale-presentazione.pdf)
 
 ## Dataset e fonti
 
