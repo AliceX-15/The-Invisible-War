@@ -58,3 +58,9 @@ L'interpretazione deve tenere conto della copertura variabile della raccolta, de
 - [EuRepoC – Cyber Conflict Briefing 2023](https://eurepoc.eu/wp-content/uploads/2024/01/EuRepoC-Cyber-Conflict-Briefing-2023-Cyber-Activity-Balance.pdf)
 - [Microsoft – Digital Defense Report 2024](https://www.microsoft.com/en-us/security/security-insider/intelligence-reports/microsoft-digital-defense-report-2024)
 - [ENISA – Sectorial Threat Landscape: Public Administration](https://www.enisa.europa.eu/publications/enisa-sectorial-threat-landscape-public-administration)
+
+## Uso dell'AI generativa
+- **Dove ha aiutato:** nella scelta e preparazione del dataset, nell'organizzazione del notebook, nella scrittura del codice e nella creazione dei grafici.
+- **Errore principale riscontrato:** inizialmente non era stata standardizzata la variabile anno, che rischiava di avere un'influenza eccessiva sul clustering.
+- **Grafici:** alcune rappresentazioni avevano etichette sovrapposte o problemi di leggibilità, che ho corretto modificando il codice.
+- **Il mio contributo:** ho verificato i risultati, corretto gli errori e controllato che le conclusioni fossero coerenti con i dati e i grafici.
